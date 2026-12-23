@@ -260,6 +260,31 @@ export default function Home() {
                 </div>
               </div>
             )}
+        <section className="mt-10 rounded-xl border border-border bg-surface p-6 text-left">
+          <div className="font-mono text-[10px] uppercase tracking-[0.2em] opacity-70 mb-2">
+            SOVEREIGN MONETIZATION STACK · PSYVERSE
+          </div>
+          <h2 className="text-xl md:text-2xl font-bold mb-2">
+            Stop Losing $400+/mo on 12% Platform Fees
+          </h2>
+          <p className="text-sm opacity-80 leading-relaxed mb-5">
+            After 29 days testing 79 live tools across 180 runs, we open-sourced all 79 MCP/x402 APIs and bundled 77 self-hosted kits ($59 vs $1,663) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.
+          </p>
+          <div className="grid sm:grid-cols-2 gap-3 mb-4">
+            <a href="https://psyverse.fun/pay?src=agi-research" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 p-4 hover:border-current/50 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70">FLAGSHIP TREATISE · $29 / ¥99</div>
+              <div className="text-sm md:text-base font-semibold mt-1">Reality Sovereignty Digital Edition →</div>
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=agi-research" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 p-4 hover:border-current/50 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70">PRODUCTION BUNDLE · $59 VS $1,663</div>
+              <div className="text-sm md:text-base font-semibold mt-1">Sovereign AI Hub (79 Tools · 77 Kits) →</div>
+            </a>
+          </div>
+          <div className="flex flex-wrap gap-5 font-mono text-xs opacity-75">
+            <a href="https://ai-for-money.psyverse.fun/?src=agi-research" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4">AI for Money Playbooks ↗</a>
+            <a href="https://psyverse.fun/payment?src=agi-research" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4">Official Settlement (WeChat · Alipay · USDC · PayPal) ↗</a>
+          </div>
+        </section>
           </div>
         </div>
       </main>
