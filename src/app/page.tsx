@@ -268,19 +268,24 @@ export default function Home() {
             Stop Losing $400+/mo on 12% Platform Fees
           </h2>
           <p className="text-sm opacity-80 leading-relaxed mb-5">
-            After 29 days testing 79 live tools across 180 runs, we open-sourced all 79 MCP/x402 APIs and bundled 77 self-hosted kits ($59 vs $1,663) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.
+            After 30 days testing 110 live tools across 180 runs, start with the $9 Top-5 Starter Pack or unlock all 110 MCP/x402 APIs and 108 self-hosted kits ($59 vs $2,252, save $2,193) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.
           </p>
-          <div className="grid sm:grid-cols-2 gap-3 mb-4">
-            <a href="https://psyverse.fun/pay?src=agi-research" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 p-4 hover:border-current/50 transition-colors">
+          <div className="grid sm:grid-cols-3 gap-3 mb-4">
+            <a href="https://psyverse.fun/pay?src=agi-research&sku=master" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 p-4 hover:border-current/50 transition-colors">
               <div className="font-mono text-[10px] uppercase tracking-wider opacity-70">FLAGSHIP TREATISE · $29 / ¥99</div>
               <div className="text-sm md:text-base font-semibold mt-1">Reality Sovereignty Digital Edition →</div>
             </a>
-            <a href="https://sovereign-ai.psyverse.fun/?src=agi-research" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 p-4 hover:border-current/50 transition-colors">
-              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70">PRODUCTION BUNDLE · $59 VS $1,663</div>
-              <div className="text-sm md:text-base font-semibold mt-1">Sovereign AI Hub (79 Tools · 77 Kits) →</div>
+            <a href="https://psyverse.fun/pay?src=agi-research&sku=sovereign-ai&tier=starter#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-emerald-500/40 p-4 hover:border-emerald-400/70 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-75">LOW-FRICTION ENTRY · $9 STARTER</div>
+              <div className="text-sm md:text-base font-semibold mt-1">$9 Top-5 Starter Pack →</div>
+            </a>
+            <a href="https://psyverse.fun/pay?src=agi-research&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 p-4 hover:border-current/50 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70">ALL-108-KIT · $59 VS $2,252</div>
+              <div className="text-sm md:text-base font-semibold mt-1">Sovereign AI Hub (110 Tools · 108 Kits) →</div>
             </a>
           </div>
           <div className="flex flex-wrap gap-5 font-mono text-xs opacity-75">
+            <a href="https://sovereign-ai.psyverse.fun/?src=agi-research" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4">Browse 110 Live x402 APIs ↗</a>
             <a href="https://ai-for-money.psyverse.fun/?src=agi-research" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4">AI for Money Playbooks ↗</a>
             <a href="https://psyverse.fun/payment?src=agi-research" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4">Official Settlement (WeChat · Alipay · USDC · PayPal) ↗</a>
           </div>
